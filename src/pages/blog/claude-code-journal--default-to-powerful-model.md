@@ -21,13 +21,13 @@ When I first started using CC, I tended to use Sonnet only and occasionally Opus
 
 ## Using powerful models is better because...
 
-To simplify the discussion here I would put the 4 Claude models into just 2 bins, powerful models (Opus and Fable) and less powerful models (Sonnet and Haiku). Using a powerful model is better because it makes fewer mistakes. Making fewer mistakes generally means that it writes less faulty content and performs tasks that better align with your intent. I think anyone who has worked with Claude models before can attest to this.
+To simplify the discussion here I would put the 4 Claude models into just 2 bins, powerful models (Opus and Fable) and less powerful models (Sonnet and Haiku). **Using a powerful model is better because it makes fewer mistakes.** Making fewer mistakes generally means that it writes less faulty content and performs tasks that better align with your intent. I think anyone who has worked with Claude models before can attest to this.
 
 The powerful model is able to capture nuances in the content better, allowing it to understand what the overall content is about rather than just what the individual components are doing. This allows it to make in depth analysis, identify subtle mistakes, and write tests that capture behaviors rather than just testing syntax correctness.
 
-So why don't we just use a powerful model all the time? Cost! Duh! A powerful model costs more per token compared to the less powerful ones. Now does this mean that the choice of model depends on the available budget that one has? Not necessarily. You can choose to pay more upfront to have a powerful model generate content that works in one shot, or you can choose to use a less powerful model that requires a few rounds to get it working. The latter choice may cost less in terms of token cost, but each round costs your time and attention.
+So why don't we just use a powerful model all the time? Cost! Duh! A powerful model costs more per token compared to the less powerful ones. Now does this mean that the choice of model depends on the available budget that one has? Not necessarily. You can choose to pay more upfront to have a powerful model generate content that works in one shot, or you can choose to use a less powerful model that requires a few rounds to get it working. The latter choice may cost less in terms of token cost, but **each round costs your time and attention**.
 
-So the question becomes, how much do you value your time? I value my time and thus using a powerful model is worth it for me, especially since I have a subscription and do not pay API costs. However, in my opinion, there is still a place for the less powerful models. After all, they are still being offered by the model provider, which means they see value in them. Read on to find out more about this! =D
+So the question becomes, **how much do you value your time?** I value my time and thus using a powerful model is worth it for me, especially since I have a subscription and do not pay API costs. However, in my opinion, there is still a place for the less powerful models. After all, they are still being offered by the model provider, which means they see value in them. Read on to find out more about this! =D
 
 ## Opus vs Fable
 
@@ -45,7 +45,7 @@ Opus:
 - understands the content well and is able to identify most of the parts of the content that get affected if we change one of them.
 - requires a few rounds of analyzing the content to reach the same level of analysis as Fable.
 
-Besides these findings, from my experience, I do not notice much difference in terms of content quality and the speed at which tasks are being completed. This, combined with the differences I mentioned above, means that using Fable is more of a "convenience", since it arrives at the intended result with fewer turns. But Fable eats up my usage limit faster, and if both give relatively the same quality but one is more expensive (uses more tokens), then of course I choose the one that uses fewer tokens. Why not pay for the time I save, like I argued above? Because even with my subscription, only 50% of my usage can go to Fable, and Fable burns tokens at an extremely fast rate. It reaches a point where cost is becoming an issue. That is why for me, Opus is mainly my daily go-to model.
+Besides these findings, from my experience, I do not notice much difference in terms of content quality and the speed at which tasks are being completed. This, combined with the differences I mentioned above, means that **using Fable is more of a "convenience"**, since it arrives at the intended result with fewer turns. But Fable eats up my usage limit faster, and if both give relatively the same quality but one is more expensive (uses more tokens), then of course I choose the one that uses fewer tokens. Why not pay for the time I save, like I argued above? Because even with my subscription, only 50% of my usage can go to Fable, and Fable burns tokens at an extremely fast rate. It reaches a point where cost is becoming an issue. That is why for me, **Opus is mainly my daily go-to model**.
 
 But disclaimer: I do not work with large repositories, only ones that one would consider as a side project. So perhaps I might see the difference once I start working with large repositories. If that is the case, I shall report back my findings!
 
@@ -71,9 +71,9 @@ Sonnet:
 
 For the push back, I remember many incidents where Opus said something like: ok, you want this? But you decided against it last time according to the commit history.
 
-Based on the points I listed, I think you can see that there is nothing "wrong" with Sonnet, but rather "the way" it is used is very different. Sonnet is intended to be used as a "copilot" where you are working together with it on a task, while Opus is more suited for situations where you delegate a task and let it do it independently.
+Based on the points I listed, I think you can see that there is nothing "wrong" with Sonnet, but rather "the way" it is used is very different. **Sonnet is intended to be used as a "copilot"** where you are working together with it on a task, while **Opus is more suited for situations where you delegate a task** and let it do it independently.
 
-So does this mean that model choice depends on the situation and that I am already disagreeing with my own statement: using a powerful model is better? No. Remember, I said "is better" and not "only". In the first post I said "always", and I would now put it as "by default". Unless our daily work is 100% repetitive and the same, we usually do not have exact instructions to tell Claude what to do. There is always this initial "exploration" phase to understand the task and then do it. In such cases, Opus almost always wins because it does not rely on explicit instructions only. Sure, you can iterate over the task with Sonnet and probably achieve the same results. But that is going to cost you a few iteration rounds. Is that worth your time?
+So does this mean that model choice depends on the situation and that I am already disagreeing with my own statement: using a powerful model is better? No. Remember, I said "is better" and not "only". In the first post I said "always", and I would now put it as **"by default"**. Unless our daily work is 100% repetitive and the same, we usually do not have exact instructions to tell Claude what to do. There is always this initial "exploration" phase to understand the task and then do it. In such cases, **Opus almost always wins because it does not rely on explicit instructions only**. Sure, you can iterate over the task with Sonnet and probably achieve the same results. But that is going to cost you a few iteration rounds. Is that worth your time?
 
 ## Opus vs Haiku
 
@@ -83,18 +83,18 @@ And now we are down to the smallest and the least powerful Claude model: Haiku. 
 - changing configs
 - going through a checklist
 
-These cases for me are not tasks but rather mere actions that the model needs to take, which Haiku can do a good job of. These cases don't happen often, but they do occur. And when they do occur, using Opus definitely looks like overkill.
+These cases for me are **not tasks but rather mere actions** that the model needs to take, which Haiku can do a good job of. These cases don't happen often, but they do occur. And when they do occur, using Opus definitely looks like overkill.
 
 For me these cases almost always happen during a session with Opus, and starting a new Haiku session just for that can break the flow, because you need to start the Haiku session, monitor that it does the task, return back to the Opus session and report what has happened. These extra steps for me are not worth it most of the time. An exception would be a planner-worker or an orchestration session, where new workers are spawned constantly and we can just spawn a new Haiku session easily for the one-off task.
 
 ## The price of using a powerful model
 
-However, after using primarily Opus for a while now (1-2 months), I realised that there is a price to pay for this "convenience" that I get from Opus over Sonnet:
+However, after using primarily Opus for a while now (1-2 months), I realised that **there is a price to pay** for this "convenience" that I get from Opus over Sonnet:
 
-- Opus is able to provide very convincing arguments that can sometimes cause me to deviate from the original goal. This is bad because I should be in control and not Opus.
-- Opus will always find mistakes when asked. This is probably a side effect of the way it is post-trained to follow user instructions or intent more closely, which in this case is to find mistakes when asked. This means that if I keep asking for a review, the review rounds never end.
-- Opus is able to generate working content way faster than I can digest it. Again this can be bad, because I should know what I am doing, right?
+- Opus is able to provide very convincing arguments that can sometimes **cause me to deviate from the original goal**. This is bad because I should be in control and not Opus.
+- Opus will always find mistakes when asked. This is probably a side effect of the way it is post-trained to follow user instructions or intent more closely, which in this case is to find mistakes when asked. This means that if I keep asking for a review, **the review rounds never end**.
+- Opus is able to generate working content **way faster than I can digest it**. Again this can be bad, because I should know what I am doing, right?
 
-So what do I do about it? For the first one, I keep a PRD (product requirements document) file and create plans first before implementation. And during implementation I am rigid and do not deviate from the plan and the PRD. For the second one, I stop the review rounds when the findings do not affect the functionality at all and are mostly formalities or aesthetics. For the third one, I am not sure yet. For now it is mainly random checks on the content plus running the code myself, so this is still an open question for me.
+So what do I do about it? For the first one, I **keep a PRD (product requirements document) file and create plans first** before implementation. And during implementation I am rigid and **do not deviate from the plan and the PRD**. For the second one, I **stop the review rounds when the findings do not affect the functionality** at all and are mostly formalities or aesthetics. For the third one, I am not sure yet. For now it is mainly random checks on the content plus running the code myself, so **this is still an open question for me**.
 
-So where do things stand? Opus is still my daily go-to model, and I am still working on evaluating the models. At the end of the day, I believe that with enough discipline and understanding of how models work, one can still be in charge no matter how powerful the models become!
+So where do things stand? Opus is still my daily go-to model, and I am still working on evaluating the models. At the end of the day, I believe that **with enough discipline and understanding of how models work, one can still be in charge** no matter how powerful the models become!
